@@ -4,29 +4,31 @@
 
 [查看全部公开仓库](https://github.com/orgs/AboutGame/repositories) · 以下为精选项目，跨组织项目标明来源。
 
-## 选择引擎
+## 引擎与实验项目
 
-[bevy](https://github.com/AboutGame/bevy) · [stride](https://github.com/AboutGame/stride) · [KlayGE](https://github.com/AboutGame/KlayGE) · [AtomicGameEngine](https://github.com/AboutGame/AtomicGameEngine) · [RobustToolbox](https://github.com/AboutGame/RobustToolbox) · [KYEngine](https://github.com/AboutGame/KYEngine) · [Game-Challenge/Hazel（游戏引擎）](https://github.com/Game-Challenge/Hazel) · [Game-Challenge/ogre](https://github.com/Game-Challenge/ogre)
+[bevy](https://github.com/AboutGame/bevy) · [stride](https://github.com/AboutGame/stride) · [KlayGE](https://github.com/AboutGame/KlayGE) · [AtomicGameEngine](https://github.com/AboutGame/AtomicGameEngine) · [RobustToolbox](https://github.com/AboutGame/RobustToolbox) · [KYEngine](https://github.com/AboutGame/KYEngine) · [Game-Challenge/Hazel（游戏引擎）](https://github.com/Game-Challenge/Hazel) · [Game-Challenge/ogre](https://github.com/Game-Challenge/ogre) · [Game-Challenge/MeowEngine](https://github.com/Game-Challenge/MeowEngine) · [Game-Challenge/WickedEngine](https://github.com/Game-Challenge/WickedEngine) · [Game-Challenge/3DEngine](https://github.com/Game-Challenge/3DEngine)
 
 ## 渲染与模型
 
-[Game-Challenge/DiligentEngine](https://github.com/Game-Challenge/DiligentEngine) · [AboutGitPersonal/gltf-pipeline](https://github.com/AboutGitPersonal/gltf-pipeline) · [AboutToy/assimp](https://github.com/AboutToy/assimp) · [AboutUnreal/gamedevguide](https://github.com/AboutUnreal/gamedevguide)
+[Game-Challenge/DiligentEngine](https://github.com/Game-Challenge/DiligentEngine) · [AboutGitPersonal/gltf-pipeline](https://github.com/AboutGitPersonal/gltf-pipeline) · [assimp](https://github.com/AboutGame/assimp) · [AboutUnreal/gamedevguide](https://github.com/AboutUnreal/gamedevguide) · [Game-Challenge/mini3d（软件渲染入门）](https://github.com/Game-Challenge/mini3d)
 
 ## 物理与语言绑定
 
-[Game-Challenge/box2d](https://github.com/Game-Challenge/box2d) · [Game-Challenge/Chipmunk2D](https://github.com/Game-Challenge/Chipmunk2D) · [CollectAIRelated/bullet3](https://github.com/CollectAIRelated/bullet3) · [AbooutCSharp/Box2DSharp](https://github.com/AbooutCSharp/Box2DSharp)
+[Game-Challenge/box2d](https://github.com/Game-Challenge/box2d) · [Game-Challenge/Chipmunk2D](https://github.com/Game-Challenge/Chipmunk2D) · [CollectAIRelated/bullet3](https://github.com/CollectAIRelated/bullet3) · [AbooutCSharp/Box2DSharp](https://github.com/AbooutCSharp/Box2DSharp) · [Game-Challenge/VolatilePhysics](https://github.com/Game-Challenge/VolatilePhysics)
 
 ## 寻路、行为与特效
 
-[recastnavigation](https://github.com/AboutGame/recastnavigation) · [behaviac](https://github.com/AboutGame/behaviac) · [Effekseer](https://github.com/AboutGame/Effekseer) · [SpriteSheetPacker](https://github.com/AboutGame/SpriteSheetPacker)
+[recastnavigation](https://github.com/AboutGame/recastnavigation) · [behaviac](https://github.com/AboutGame/behaviac) · [Effekseer](https://github.com/AboutGame/Effekseer) · [SpriteSheetPacker](https://github.com/AboutGame/SpriteSheetPacker) · [Game-Challenge/A-Star-Pathfinding-for-Platformers（Unity 平台跳跃）](https://github.com/Game-Challenge/A-Star-Pathfinding-for-Platformers)
 
-## 框架和配套项目
+## MonoGame 与 Bevy 配套项目
 
-[AbooutCSharp/MonoGame](https://github.com/AbooutCSharp/MonoGame) · [MonoGame-Samples](https://github.com/AboutGame/MonoGame-Samples) · [MonogameDistanceFont](https://github.com/AboutGame/MonogameDistanceFont) · [Game-Challenge/bevy_asset_loader](https://github.com/Game-Challenge/bevy_asset_loader)
+[AbooutCSharp/MonoGame](https://github.com/AbooutCSharp/MonoGame) · [MonoGame-Samples](https://github.com/AboutGame/MonoGame-Samples) · [MonogameDistanceFont](https://github.com/AboutGame/MonogameDistanceFont) · [MonoGameUtilityClasses](https://github.com/AboutGame/MonoGameUtilityClasses)
+
+[Game-Challenge/bevy_asset_loader](https://github.com/Game-Challenge/bevy_asset_loader) · [Game-Challenge/bevy_common_assets](https://github.com/Game-Challenge/bevy_common_assets) · [Game-Challenge/bevy_motion_matching](https://github.com/Game-Challenge/bevy_motion_matching)
 
 ## 阅读完整游戏源码
 
-[DOOM](https://github.com/AboutGame/DOOM) · [Quake-III-Arena](https://github.com/AboutGame/Quake-III-Arena) · [osu](https://github.com/AboutGame/osu) · [doomretro](https://github.com/AboutGame/doomretro) · [duelyst](https://github.com/AboutGame/duelyst) · [AboutToy/DOOM-3-BFG](https://github.com/AboutToy/DOOM-3-BFG)
+[DOOM](https://github.com/AboutGame/DOOM) · [Quake-III-Arena](https://github.com/AboutGame/Quake-III-Arena) · [osu](https://github.com/AboutGame/osu) · [doomretro](https://github.com/AboutGame/doomretro) · [duelyst](https://github.com/AboutGame/duelyst) · [DOOM-3-BFG](https://github.com/AboutGame/DOOM-3-BFG) · [fucktodo/space-station-14（RobustToolbox）](https://github.com/fucktodo/space-station-14)
 
 ## 开发资料
 
