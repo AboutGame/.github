@@ -1,4 +1,4 @@
-# 游戏引擎与跨引擎开发
+# 跨引擎游戏开发与完整作品
 
 按引擎、物理、寻路、特效和完整游戏查找项目，附语言绑定和引擎专题入口。
 
@@ -6,17 +6,15 @@
 
 ## 引擎与实验项目
 
-[Scut-samples（斗地主、卡牌和聊天等联机示例）](https://github.com/AboutGame/Scut-samples) · [GeekServer（Unity 与 Cocos Creator 联机示例）](https://github.com/AboutGame/GeekServer)
-
-[bevy](https://github.com/AboutGame/bevy) · [stride](https://github.com/AboutGame/stride) · [KlayGE](https://github.com/AboutGame/KlayGE) · [AtomicGameEngine](https://github.com/AboutGame/AtomicGameEngine) · [RobustToolbox](https://github.com/AboutGame/RobustToolbox) · [KYEngine](https://github.com/AboutGame/KYEngine) · [Game-Challenge/Hazel（游戏引擎）](https://github.com/Game-Challenge/Hazel) · [Game-Challenge/ogre](https://github.com/Game-Challenge/ogre) · [Game-Challenge/MeowEngine](https://github.com/Game-Challenge/MeowEngine) · [Game-Challenge/WickedEngine](https://github.com/Game-Challenge/WickedEngine) · [Game-Challenge/3DEngine](https://github.com/Game-Challenge/3DEngine)
+[AboutGameEngine/bevy](https://github.com/AboutGameEngine/bevy) · [AboutGameEngine/stride](https://github.com/AboutGameEngine/stride) · [AboutGameEngine/KlayGE](https://github.com/AboutGameEngine/KlayGE) · [AboutGameEngine/AtomicGameEngine](https://github.com/AboutGameEngine/AtomicGameEngine) · [AboutGameEngine/RobustToolbox](https://github.com/AboutGameEngine/RobustToolbox) · [AboutGameEngine/KYEngine](https://github.com/AboutGameEngine/KYEngine) · [AboutGameEngine/Hazel（游戏引擎）](https://github.com/AboutGameEngine/Hazel) · [AboutGameEngine/ogre](https://github.com/AboutGameEngine/ogre) · [AboutGameEngine/MeowEngine](https://github.com/AboutGameEngine/MeowEngine) · [AboutGameEngine/WickedEngine](https://github.com/AboutGameEngine/WickedEngine) · [Game-Challenge/3DEngine](https://github.com/Game-Challenge/3DEngine)
 
 ## 渲染与模型
 
-[Game-Challenge/DiligentEngine](https://github.com/Game-Challenge/DiligentEngine) · [AboutGitPersonal/gltf-pipeline](https://github.com/AboutGitPersonal/gltf-pipeline) · [assimp](https://github.com/AboutGame/assimp) · [AboutUnreal/gamedevguide](https://github.com/AboutUnreal/gamedevguide) · [Game-Challenge/mini3d（软件渲染入门）](https://github.com/Game-Challenge/mini3d)
+[AboutComputerGraphics/DiligentEngine](https://github.com/AboutComputerGraphics/DiligentEngine) · [AboutComputerGraphics/gltf-pipeline](https://github.com/AboutComputerGraphics/gltf-pipeline) · [assimp](https://github.com/AboutGame/assimp) · [AboutUnreal/gamedevguide](https://github.com/AboutUnreal/gamedevguide) · [AboutComputerGraphics/mini3d（软件渲染入门）](https://github.com/AboutComputerGraphics/mini3d)
 
 ## 物理与语言绑定
 
-[Game-Challenge/box2d](https://github.com/Game-Challenge/box2d) · [Game-Challenge/Chipmunk2D](https://github.com/Game-Challenge/Chipmunk2D) · [CollectAIRelated/bullet3](https://github.com/CollectAIRelated/bullet3) · [AbooutCSharp/Box2DSharp](https://github.com/AbooutCSharp/Box2DSharp) · [Game-Challenge/VolatilePhysics](https://github.com/Game-Challenge/VolatilePhysics)
+[AboutGamePhysics/box2d](https://github.com/AboutGamePhysics/box2d) · [AboutGamePhysics/Chipmunk2D](https://github.com/AboutGamePhysics/Chipmunk2D) · [AboutGamePhysics/bullet3](https://github.com/AboutGamePhysics/bullet3) · [AbooutCSharp/Box2DSharp](https://github.com/AbooutCSharp/Box2DSharp) · [AboutGamePhysics/VolatilePhysics](https://github.com/AboutGamePhysics/VolatilePhysics)
 
 ## 寻路、行为与特效
 
@@ -24,18 +22,30 @@
 
 ## MonoGame 与 Bevy 配套项目
 
-[AbooutCSharp/MonoGame](https://github.com/AbooutCSharp/MonoGame) · [MonoGame-Samples](https://github.com/AboutGame/MonoGame-Samples) · [MonogameDistanceFont](https://github.com/AboutGame/MonogameDistanceFont) · [MonoGameUtilityClasses](https://github.com/AboutGame/MonoGameUtilityClasses)
+[AboutGameEngine/MonoGame](https://github.com/AboutGameEngine/MonoGame) · [AboutGameEngine/MonoGame-Samples](https://github.com/AboutGameEngine/MonoGame-Samples) · [AboutGameEngine/MonogameDistanceFont](https://github.com/AboutGameEngine/MonogameDistanceFont) · [AboutGameEngine/MonoGameUtilityClasses](https://github.com/AboutGameEngine/MonoGameUtilityClasses)
 
-[Game-Challenge/bevy_asset_loader](https://github.com/Game-Challenge/bevy_asset_loader) · [Game-Challenge/bevy_common_assets](https://github.com/Game-Challenge/bevy_common_assets) · [Game-Challenge/bevy_motion_matching](https://github.com/Game-Challenge/bevy_motion_matching)
+[AboutGameEngine/bevy_asset_loader](https://github.com/AboutGameEngine/bevy_asset_loader) · [AboutGameEngine/bevy_common_assets](https://github.com/AboutGameEngine/bevy_common_assets) · [AboutGameEngine/bevy_motion_matching](https://github.com/AboutGameEngine/bevy_motion_matching)
 
 ## 阅读完整游戏源码
 
-[DOOM](https://github.com/AboutGame/DOOM) · [Quake-III-Arena](https://github.com/AboutGame/Quake-III-Arena) · [osu](https://github.com/AboutGame/osu) · [doomretro](https://github.com/AboutGame/doomretro) · [duelyst](https://github.com/AboutGame/duelyst) · [DOOM-3-BFG](https://github.com/AboutGame/DOOM-3-BFG) · [fucktodo/space-station-14（RobustToolbox）](https://github.com/fucktodo/space-station-14)
+[DOOM](https://github.com/AboutGame/DOOM) · [Quake-III-Arena](https://github.com/AboutGame/Quake-III-Arena) · [osu](https://github.com/AboutGame/osu) · [doomretro](https://github.com/AboutGame/doomretro) · [duelyst](https://github.com/AboutGame/duelyst) · [DOOM-3-BFG](https://github.com/AboutGame/DOOM-3-BFG) · [AboutGame/space-station-14（RobustToolbox）](https://github.com/AboutGame/space-station-14)
 
 ## 开发资料
 
-[GameDev-Resources](https://github.com/AboutGame/GameDev-Resources) · [GameDevelopmentLinks](https://github.com/AboutGame/GameDevelopmentLinks) · [magictools](https://github.com/AboutGame/magictools) · [AboutGameEngineGraphics](https://github.com/AboutGame/AboutGameEngineGraphics)
+[AboutDeveloperResources/GameDev-Resources](https://github.com/AboutDeveloperResources/GameDev-Resources) · [AboutDeveloperResources/GameDevelopmentLinks](https://github.com/AboutDeveloperResources/GameDevelopmentLinks) · [AboutDeveloperResources/magictools](https://github.com/AboutDeveloperResources/magictools) · [AboutComputerGraphics/AboutGameEngineGraphics](https://github.com/AboutComputerGraphics/AboutGameEngineGraphics)
+
+## 联网游戏示例
+
+[Scut-samples（斗地主、卡牌和聊天等联机示例）](https://github.com/AboutGame/Scut-samples) · [GeekServer（Unity 与 Cocos Creator 联机示例）](https://github.com/AboutGame/GeekServer)
 
 ## 相关方向
 
 [C# 与 .NET](https://github.com/AbooutCSharp) · [Cocos 开发与示例](https://github.com/AboutCocosCreator) · [Godot 游戏实践](https://github.com/AboutGodot) · [Unreal Engine 开发](https://github.com/AboutUnreal) · [游戏服务端与网络](https://github.com/AboutServer)
+
+## 相关项目
+
+[AboutLua/polestar](https://github.com/AboutLua/polestar) · [Game-Challenge/NavMesh](https://github.com/Game-Challenge/NavMesh) · [Game-Challenge/Pathfinder](https://github.com/Game-Challenge/Pathfinder) · [Game-Challenge/RVO2-CS](https://github.com/Game-Challenge/RVO2-CS)
+
+## 相关专题
+
+[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [开发资源与技术索引](https://github.com/AboutDeveloperResources) · [游戏模组与扩展](https://github.com/AboutGameModding) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [图形学与渲染器](https://github.com/AboutComputerGraphics) · [跨引擎物理](https://github.com/AboutGamePhysics) · [桌面软件与实用工具](https://github.com/AboutToy)
