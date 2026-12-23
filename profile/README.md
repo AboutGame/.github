@@ -40,7 +40,7 @@
 
 ## 相关方向
 
-[C# 与 .NET](https://github.com/AbooutCSharp) · [Cocos 开发与示例](https://github.com/AboutCocosCreator) · [Godot 游戏实践](https://github.com/AboutGodot) · [Unreal Engine 开发](https://github.com/AboutUnreal) · [游戏服务端与网络](https://github.com/AboutServer)
+[C# 与 .NET](https://github.com/AbooutCSharp) · [Cocos 开发与示例](https://github.com/AboutCocosCreator) · [Godot 游戏实践](https://github.com/AboutGodot) · [Unreal Engine 开发](https://github.com/AboutUnreal) · [服务端框架与后端组件](https://github.com/AboutServer)
 
 ## 相关项目
 
@@ -48,4 +48,4 @@
 
 ## 相关专题
 
-[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [开发资源与技术索引](https://github.com/AboutDeveloperResources) · [游戏模组与扩展](https://github.com/AboutGameModding) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [图形学与渲染器](https://github.com/AboutComputerGraphics) · [跨引擎物理](https://github.com/AboutGamePhysics) · [桌面软件与实用工具](https://github.com/AboutToy)
+[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [开发资源与技术索引](https://github.com/AboutDeveloperResources) · [游戏模组与扩展](https://github.com/AboutGameModding) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [图形学与渲染器](https://github.com/AboutComputerGraphics) · [跨引擎物理](https://github.com/AboutGamePhysics) · [桌面与实用工具](https://github.com/AboutToy)
