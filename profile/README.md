@@ -44,7 +44,7 @@
 
 ## 相关项目
 
-[AboutLua/polestar](https://github.com/AboutLua/polestar) · [Game-Challenge/NavMesh](https://github.com/Game-Challenge/NavMesh) · [Game-Challenge/Pathfinder](https://github.com/Game-Challenge/Pathfinder) · [Game-Challenge/RVO2-CS](https://github.com/Game-Challenge/RVO2-CS)
+[AboutLua/polestar](https://github.com/AboutLua/polestar) · [Game-Challenge/NavMesh](https://github.com/Game-Challenge/NavMesh) · [Game-Challenge/Pathfinder](https://github.com/Game-Challenge/Pathfinder) · [AbooutCSharp/RVO2-CS](https://github.com/AbooutCSharp/RVO2-CS)
 
 ## 相关专题
 
