@@ -46,6 +46,8 @@
 
 ## 相关项目
 
+- [CameraPlus](https://github.com/AboutGame/CameraPlus) 为 RimWorld 提供相机缩放和远景标记。
+
 [AboutLua/polestar](https://github.com/AboutLua/polestar) · [Game-Challenge/NavMesh](https://github.com/Game-Challenge/NavMesh) · [Game-Challenge/Pathfinder](https://github.com/Game-Challenge/Pathfinder) · [AbooutCSharp/RVO2-CS](https://github.com/AbooutCSharp/RVO2-CS)
 
 ## 相关专题
